@@ -1,0 +1,6 @@
+@Sarfha.APIs_HostAddress = http://localhost:5004
+
+GET {{Sarfha.APIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
